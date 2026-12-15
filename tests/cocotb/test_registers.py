@@ -4,9 +4,9 @@ from cocotb.triggers import Timer
 async def tick(dut, cycles=1):
     for _ in range(cycles):
         dut.clk.value = 0
-        await Timer(5, units="ns")
+        await Timer(5, unit="ns")
         dut.clk.value = 1
-        await Timer(5, units="ns")
+        await Timer(5, unit="ns")
 
 async def write_reg(dut, address, value):
     dut.req.value = 1
@@ -22,7 +22,7 @@ async def read_reg(dut, address):
     dut.req.value = 1
     dut.wr_en.value = 0
     dut.addr.value = address
-    await Timer(1, units="ns")
+    await Timer(1, unit="ns")
     value = int(dut.rdata.value)
     dut.req.value = 0
     await tick(dut)
