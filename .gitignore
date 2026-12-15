@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+sim/*
+!sim/.gitkeep
+tests/cocotb/sim_build/
+tests/cocotb/results.xml
