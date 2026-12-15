@@ -209,7 +209,3 @@ Palladium, ZeBu, or Veloce.
 > transactors, BFMs, partitioning, CDC, FPGA prototyping, and
 > host/target verification methodology.
 
-Only describe PCIe endpoint integration or FPGA hardware validation as
-completed after those features have actually been implemented and
-tested.
-
